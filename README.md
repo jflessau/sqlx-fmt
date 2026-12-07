@@ -8,9 +8,17 @@ This is not an official sqlx project, just something I always wanted to have.
 
 ## Installation
 
-Install [sqruff](https://github.com/quarylabs/sqruff) if you haven't already: `cargo install sqruff`
+Both methods require [sqruff](https://github.com/quarylabs/sqruff). If it isn't already installed, run `cargo install sqruff`.
 
-Install a published release with `cargo install sqlx-fmt --locked`, or build from source:
+### Install from crates.io
+
+Install the latest published release of [sqlx-fmt](https://crates.io/crates/sqlx-fmt):
+
+```bash
+cargo install sqlx-fmt --locked
+```
+
+### Build from source
 
 ```bash
 git clone https://github.com/jflessau/sqlx-fmt.git
