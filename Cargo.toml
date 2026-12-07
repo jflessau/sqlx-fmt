@@ -2,6 +2,12 @@
 name = "sqlx-fmt"
 version = "0.4.0"
 edition = "2024"
+description = "Format and check SQL inside Rust sqlx macros using sqruff."
+license = "MIT"
+repository = "https://github.com/jflessau/sqlx-fmt"
+keywords = ["sqlx", "sql", "formatter", "sqruff"]
+categories = ["command-line-utilities", "development-tools"]
+exclude = ["/.github", "/action.yml", "/code_to_format"]
 
 [dependencies]
 clap = { version = "4.0", features = ["derive", "env"] }

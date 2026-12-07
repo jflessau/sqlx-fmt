@@ -10,7 +10,7 @@ This is not an official sqlx project, just something I always wanted to have.
 
 Install [sqruff](https://github.com/quarylabs/sqruff) if you haven't already: `cargo install sqruff`
 
-Then install sqlx-fmt with:
+Install a published release with `cargo install sqlx-fmt --locked`, or build from source:
 
 ```bash
 git clone https://github.com/jflessau/sqlx-fmt.git
@@ -85,6 +85,8 @@ The action installs Sqruff automatically. Set `sqruff-version` explicitly to tes
 ## Development
 
 TDD is encouraged! To run the tests, use `cargo test` (or `cargo nextest run` if you have [cargo-nextest](https://nexte.st/) installed).
+
+Maintainers: see the [crates.io release checklist](https://github.com/jflessau/sqlx-fmt/blob/main/.github/RELEASING.md).
 
 ## License
 
